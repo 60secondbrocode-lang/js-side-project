@@ -67,3 +67,54 @@ function getHumanChoice(){
 
 let humanScore = 0;
 let computerScore = 0;
+
+
+// Step 5: Write the logic to play a single round
+// Your game will be played round by round. You will write a function that takes the human and computer player choices as arguments, plays a single round, increments the round winner’s score and logs a winner announcement.
+
+// Create a new function named playRound.
+// Define two parameters for playRound: humanChoice and computerChoice. Use these two parameters to take the human and computer choices as arguments.
+// Make your function’s humanChoice parameter case-insensitive so that players can input “rock”, “ROCK”, “RocK”, or other variations.
+// Write the code for your playRound function to console.log a string value representing the round winner, such as: “You lose! Paper beats Rock”.
+// Increment the humanScore or computerScore variable based on the round winner.
+
+
+// FUNCTION  playRound(humanChoice,computerChoice)
+//    SET humanChoice to lowerCase
+
+//  IF humanChoice equals computerChoice  THEN 
+//      DISPLAY : "It is a tie"
+     
+// IF (humanChoice is "rock" and computerChoice is "scissors")
+//    OR (humanChoice is "scissors" and computerChoice is "paper")
+//    OR (humanChoice is "paper" and computerChoice is "rock") THEN 
+//    display : "You won" + humanChoice + beat + computerChoice
+//    humanScore++
+
+
+
+// ELSE 
+//     DISPLAY : "You lose!!" + computerChoice + beat + humanChoice
+//     computerScore+++
+//     END IF 
+// END FUNCTION 
+
+
+function playRound(humanChoice , computerChoice){
+    humanChoice = humanChoice.toLowerCase()
+    if (humanChoice === computerChoice){
+        console.log("It's is a tie!");
+    }
+    else if((humanChoice === "rock" && computerChoice === "scissors") 
+        || (humanChoice === "scissors" && computerChoice === "paper") 
+        || (humanChoice === "paper" && computerChoice === "rock")){
+            console.log("You won!" + " " + humanChoice + " " + "beat" + " " +  computerChoice)
+            humanScore++;
+        }
+    else{
+        console.log("You lose!" + " " + computerChoice + " " + "beat" + " " + humanChoice)
+        computerScore++;
+    }
+}
+
+(playRound("scissors", "scissors")) 
