@@ -13,7 +13,7 @@
 //   ELSE 
 //      RETURN "paper"
 
-//      END IF
+//  END IF
 
 
 function getComputerChoice(){
@@ -29,4 +29,33 @@ function getComputerChoice(){
     }
 }
 
-console.log(getComputerChoice());
+
+
+
+
+// Step 3: Write the logic to get the human choice
+// Your game will be played by a human player. You will write a function that takes the user choice and returns it.
+
+// Create a new function named getHumanChoice.
+// Write the code so that getHumanChoice will return one of the valid choices depending on what the user inputs.
+// Hint: Use the prompt method to get the user’s input.
+// You do not need to handle reprompting if the user enters an invalid input, as that would require things we will teach later. For now, just assume the user will always enter a valid choice.
+
+
+
+// FUNCTION getHumanChoice()
+//   PROMPT for user choice (rock,paper,scissors) and store as HumanChoice 
+//   RETURN humanChoice
+// END FUNCTION      
+
+
+function getHumanChoice(){
+    let humanChoice = prompt("rock, paper and scissors");
+    return humanChoice;
+}
+
+
+
+
+
+
