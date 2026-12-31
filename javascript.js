@@ -67,11 +67,11 @@
 // FUNCTION getComputerChoice
 //   SET randomValue to Math.random()
 //   IF randomValue is less than 0.33 THEN 
-//      return "rock"
+//      RETURN "rock"
 //   ELSE IF randomValue is less than 0.66 THEN 
-//      return "paper"
+//      RETURN "paper"
 //   ELSE 
-//      return "scissors"
+//      RETURN "scissors"
 
 
 function getComputerChoice(){
@@ -87,4 +87,93 @@ function getComputerChoice(){
   }
 }
 
+
+// FUNCTION getHumanChoice 
+//   SET humanChoice to prompt("enter rock,paper, or scissors")
+//       RETURN humanChoice
+
+function getHumanChoice(){
+  let humanChoice = prompt("enter rock,paper, or scissors");
+  return humanChoice ;
+}
  
+
+// SET humanScore to 0
+// SET computerScore to 0
+
+let humanScore = 0;
+let computerScore = 0;
+
+
+// FUNCTION playRound (humanChoice, computerChoice)
+//     SET humanChoice to lowerCase
+    
+    
+
+//     IF humanChoice is rock and computerChoice is scissors THEN 
+//        display: "You win! Rock beats Scissors"
+          //     SET  humanScore++
+
+//     ELSE IF humanChoice is paper and computerChoice is rock THEN 
+//        display: "You win! Paper beats Rock"
+          //     SET  humanScore++
+
+//     ELSE IF humanChoice is scissors and computerChoice is paper THEN 
+//        display: "You win! Scissors beats Paper"
+          //     SET  humanScore++
+
+//     ELSE IF computerChoice is rock and humanChoice is scissors THEN 
+//        display: "Computer win! Rock beats Scissors"
+          //     SET  humanScore++
+
+//     ELSE IF computerChoice is paper and humanChoice is rock THEN 
+//        display: "Computer win! Paper beats Rock"
+        //     SET  computerScore++
+
+//     ELSE IF computerChoice is rock and humanChoice is scissors THEN 
+//        display: "Computer win! Scissors beats Paper"
+       //     SET  computerScore++
+
+//     ELSE humanChoice is equal to computerScore THEN 
+//        display: " It is a tie "
+      //     SET  computerScore++
+
+
+
+
+    
+function playRound(humanChoice, computerChoice){
+  let caseIncentive = humanChoice.toLowerCase();
+
+  if(caseIncentive === "rock" && computerChoice === "scissors"){
+    console.log("You win! Rock beats Scissors");
+    humanScore++
+  }
+  else if(caseIncentive === "paper" && computerChoice === "rock"){
+    console.log("You win! Paper beats rock");
+    humanScore++
+  }
+  else if(caseIncentive === "scissors" && computerChoice === "paper"){
+    console.log("You win! Scissors beats Paper");
+    humanScore++
+  }
+
+  else if(computerChoice === "rock" && caseIncentive === "scissors"){
+    console.log("Computer win! Rock beats Scissors")
+      computerScore++
+  }
+
+  else if(computerChoice === "paper" && caseIncentive === "rock"){
+    console.log("Computer win! Paper beats Rock")
+      computerScore++
+  }
+
+  else if(computerChoice === "scissors" && caseIncentive === "paper"){
+    console.log("Computer win! Scissors beats Paper")
+      computerScore++
+  }
+
+}
+
+
+
